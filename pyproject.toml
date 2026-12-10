@@ -25,7 +25,7 @@ classifiers = [
     "Topic :: Software Development :: Quality Assurance",
 ]
 dependencies = [
-    "counterweight>=0.2.0",
+    "counterweight>=0.2.1",
     "pydantic>=2.11",
     "pygments>=2.17",
     "watchfiles>=1.0",
@@ -63,9 +63,6 @@ exclude-newer = "7 days"
 # counterweight and waxy (its layout engine, which counterweight tracks closely) are first-party,
 # so their releases are adopted without waiting out the cooldown.
 exclude-newer-package = { counterweight = false, waxy = false }
-
-[tool.uv.sources]
-counterweight = { git = "https://github.com/JoshKarpel/counterweight", rev = "58e6db6c30ba43d9f5d992d609033440d11f1b4c" }
 
 [tool.pytest.ini_options]
 addopts = ["--strict-markers", "-Werror", "--ignore-glob=mutants/*"]
