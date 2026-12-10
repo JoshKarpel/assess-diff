@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased
+
+### Fixed
+
+- **A diff with a control character in a line no longer crashes the app.**
+  A form feed, an escape, or a delete is drawn as its symbol (`␌`, `␛`, `␡`),
+  one cell wide, so it's visible and never runs as a terminal command.
+
 ## 0.2.0
 
 ### Added

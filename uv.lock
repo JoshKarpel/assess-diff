@@ -64,7 +64,7 @@ dev = [
 
 [package.metadata]
 requires-dist = [
-    { name = "counterweight", specifier = ">=0.2.0" },
+    { name = "counterweight", specifier = ">=0.2.1" },
     { name = "pydantic", specifier = ">=2.11" },
     { name = "pygments", specifier = ">=2.17" },
     { name = "watchfiles", specifier = ">=1.0" },
@@ -255,7 +255,7 @@ wheels = [
 
 [[package]]
 name = "counterweight"
-version = "0.2.0"
+version = "0.2.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "evp" },
@@ -270,9 +270,9 @@ dependencies = [
     { name = "without-logging" },
     { name = "without-streams" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/fa/7d/c09ba4f6097b67f72ead0f220d4bf88d15f7c7da7a95e39e4fb30fadeac7/counterweight-0.2.0.tar.gz", hash = "sha256:6aa7ec0d7846a5532cf47d7df3a4afa882fece1286a02580ca1f3f9a424340b7", size = 374118, upload-time = "2026-11-01T16:44:30.746Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/5d/1e/636c53da5f21bb1e818bc3f5defef600e746fd08ba25c822212ae04148b2/counterweight-0.2.1.tar.gz", hash = "sha256:247f32d5d87f7ed88478ec58449cd4a5c10987548a624bf0c790d7072e476196", size = 374200, upload-time = "2026-12-10T02:47:58.642Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/49/7a/2a42fc511c5b7746f5fee37d003de69a7356de396b51ff65f4a8dd5d4da2/counterweight-0.2.0-py3-none-any.whl", hash = "sha256:f799e37275368a9a5b71083bd9176b00a71a44315061d4fc0fa0d5ad52442d3d", size = 455768, upload-time = "2026-11-01T16:44:28.851Z" },
+    { url = "https://files.pythonhosted.org/packages/9b/c4/fa160a6ac9fbdf29ad6de5fb500d6fa00a36de746ccc2e608ff9f45724b1/counterweight-0.2.1-py3-none-any.whl", hash = "sha256:b0f732b52b12f442cccecd75b1c365e77de6580f26af884741bd29753a3e26ef", size = 455859, upload-time = "2026-12-10T02:47:57.154Z" },
 ]
 
 [[package]]
