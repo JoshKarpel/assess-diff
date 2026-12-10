@@ -131,6 +131,15 @@ async def test_a_diff_computed_already_is_drawn_in_the_first_frame(harness: Harn
     assert "reading the diff" not in harness.frames[0]
 
 
+async def test_control_characters_in_the_diff_are_drawn_as_their_symbols(harness: Harness) -> None:
+    # No null: git calls a file holding one binary, so it never reaches a diff's lines.
+    harness.scratch.write("controls.txt", "page\x0cbreak escape\x1b[31mred delete\x7f end\n")
+
+    await harness.run([harness.shot()], loaded="controls.txt")
+
+    assert "page␌break escape␛[31mred delete␡ end" in harness.frames[-1]
+
+
 async def test_the_drawn_diff_is_frozen_out_of_the_garbage_collectors_passes(harness: Harness) -> None:
     await harness.run([harness.shot()])
 

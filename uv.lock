@@ -64,7 +64,7 @@ dev = [
 
 [package.metadata]
 requires-dist = [
-    { name = "counterweight", specifier = ">=0.2.0" },
+    { name = "counterweight", git = "https://github.com/JoshKarpel/counterweight?rev=58e6db6c30ba43d9f5d992d609033440d11f1b4c" },
     { name = "pydantic", specifier = ">=2.11" },
     { name = "pygments", specifier = ">=2.17" },
     { name = "watchfiles", specifier = ">=1.0" },
@@ -255,8 +255,8 @@ wheels = [
 
 [[package]]
 name = "counterweight"
-version = "0.2.0"
-source = { registry = "https://pypi.org/simple" }
+version = "0.2.1"
+source = { git = "https://github.com/JoshKarpel/counterweight?rev=58e6db6c30ba43d9f5d992d609033440d11f1b4c#58e6db6c30ba43d9f5d992d609033440d11f1b4c" }
 dependencies = [
     { name = "evp" },
     { name = "markdown-it-py" },
@@ -269,10 +269,6 @@ dependencies = [
     { name = "without-cli" },
     { name = "without-logging" },
     { name = "without-streams" },
-]
-sdist = { url = "https://files.pythonhosted.org/packages/fa/7d/c09ba4f6097b67f72ead0f220d4bf88d15f7c7da7a95e39e4fb30fadeac7/counterweight-0.2.0.tar.gz", hash = "sha256:6aa7ec0d7846a5532cf47d7df3a4afa882fece1286a02580ca1f3f9a424340b7", size = 374118, upload-time = "2026-11-01T16:44:30.746Z" }
-wheels = [
-    { url = "https://files.pythonhosted.org/packages/49/7a/2a42fc511c5b7746f5fee37d003de69a7356de396b51ff65f4a8dd5d4da2/counterweight-0.2.0-py3-none-any.whl", hash = "sha256:f799e37275368a9a5b71083bd9176b00a71a44315061d4fc0fa0d5ad52442d3d", size = 455768, upload-time = "2026-11-01T16:44:28.851Z" },
 ]
 
 [[package]]

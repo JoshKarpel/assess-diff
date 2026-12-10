@@ -64,6 +64,9 @@ exclude-newer = "7 days"
 # so their releases are adopted without waiting out the cooldown.
 exclude-newer-package = { counterweight = false, waxy = false }
 
+[tool.uv.sources]
+counterweight = { git = "https://github.com/JoshKarpel/counterweight", rev = "58e6db6c30ba43d9f5d992d609033440d11f1b4c" }
+
 [tool.pytest.ini_options]
 addopts = ["--strict-markers", "-Werror", "--ignore-glob=mutants/*"]
 testpaths = ["tests"]
