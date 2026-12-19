@@ -60,9 +60,10 @@ assess-diff = "assess_diff.cli:main"
 
 [tool.uv]
 exclude-newer = "7 days"
-# counterweight and waxy (its layout engine, which counterweight tracks closely) are first-party,
+# counterweight, waxy (its layout engine, which counterweight tracks closely), and the without-* packages are first-party,
 # so their releases are adopted without waiting out the cooldown.
-exclude-newer-package = { counterweight = false, waxy = false }
+# `.github/dependabot.yml` mirrors this list in its cooldown's `exclude`.
+exclude-newer-package = { counterweight = false, waxy = false, without-async = false, without-cli = false, without-logging = false, without-streams = false }
 
 [tool.pytest.ini_options]
 addopts = ["--strict-markers", "-Werror", "--ignore-glob=mutants/*"]
